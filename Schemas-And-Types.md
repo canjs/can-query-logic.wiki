@@ -91,4 +91,4 @@ List Types
 
 Read the [DateStringSet example](https://canjs.com/doc/can-query-logic.html#Customtypesthatworkwiththecomparisonoperators)
 
-NOTE: Types like `DateString` need to be distinguished from `SetTypes` like `DateStringSet` because types like `DateString have different values. For example, a `DateStringSet` might have a value like "yesterday", but this would not be a valid `DateString`.
+NOTE: Types like `DateString` need to be distinguished from `SetTypes` like `DateStringSet` because types like `DateString` have different values. For example, a `DateStringSet` might have a value like "yesterday", but this would not be a valid `DateString`.
