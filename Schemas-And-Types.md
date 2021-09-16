@@ -40,7 +40,7 @@ List Types
      return // if `value` is an instance of the type
   }
   [can.new](value) {
-     return // make an instance of the type given value
+     return // Make an instance of the type given value. This can return primitive types.
   }
   [can.serialize](value) {
      return // an JSON.stringify() representation of the instance
