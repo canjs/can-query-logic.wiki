@@ -91,4 +91,25 @@ List Types
 
 Read the [DateStringSet example](https://canjs.com/doc/can-query-logic.html#Customtypesthatworkwiththecomparisonoperators)
 
-NOTE: Types like `DateString` need to be distinguished from `SetTypes` like `DateStringSet` because types like `DateString` have different values. For example, a `DateStringSet` might have a value like "yesterday", but this would not be a valid `DateString`.
+NOTE: Types like `DateString` need to be distinguished from `SetTypes` like `DateStringSet` because types like `DateString` have different values. 
+
+For example, a `DateStringSet` might have a value like "yesterday", but this would not be a valid `DateString`. In this case, you might want the query string to look like:
+
+```js
+{
+  filter: {date: {$gt: "yesterday"}}
+}
+```
+
+But, the server would return data that looks like:
+
+```
+[
+  {id: "55", date: "Wed Apr 04 2018 10:00:00 GMT-0500 (CDT)" }
+]
+```
+
+You might want `"Wed Apr 04 2018 10:00:00 GMT-0500 (CDT)"` to be a valid member of `DateString` and `DateStringSet`.
+
+BUT, you wouldn't `"yesterday"` to be a valid member of `DateString`.
+
