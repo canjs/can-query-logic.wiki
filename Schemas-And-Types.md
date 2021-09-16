@@ -58,7 +58,8 @@ List Types
        
      }
 
-     // Turn a value like `{$gt: "10-22"}` into `new GreaterThan(new DateSet("10-22"))`
+     // Turn a value like `{$gt: "10-22"}` into `new GreaterThan(new DateSet("10-22"))`.
+     // This seems to be only used by the MaybeType.  I think it might be replace-able. 
      hydrate(valueToHydrate, childrenHydrator) {
        return // hydrated value
      }
